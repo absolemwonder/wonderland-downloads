@@ -1,0 +1,1 @@
+# Wonderland MMO Downloads\n\nOfficial native client downloads for [Wonderland MMO](https://wonderland.online).\n\nSee the [Releases](https://github.com/absolemwonder/wonderland-downloads/releases) page for downloads.
